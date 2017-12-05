@@ -1,6 +1,6 @@
 # Willkommen zum Dynasys-Wiki!
 
-Dynasys ist ein Porgramm zur Modellbildung und Simulation dynamischer Systeme. Informationen zum Programm und zur Methode der dynamischen Systeme gibt es  unter http://modesim.hupfeld-software.de
+Dynasys ist ein Porgramm zur Modellbildung und Simulation dynamischer Systeme. Informationen zum Programm und zur Methode der dynamischen Systeme gibt es  unter http://modsim.hupfeld-software.de
 
 ### Programmgeschichte
 
